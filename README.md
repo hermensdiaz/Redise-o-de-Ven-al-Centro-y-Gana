@@ -72,6 +72,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | [Requisitos no funcionales](docs/requirements/non-functional) | RNF-001 a RNF-012 |
 | [Priorización de requisitos](docs/requirements/priorizacion-requisitos.md) | Priorización MoSCoW y orden de implementación |
 | [Control de cambios de requisitos](docs/requirements/cambios-segunda-entrega.md) | Requisitos nuevos y modificados en la segunda entrega |
+| [Comparación entre requisitos y diseño](docs/requirements/comparacion-requisitos-diseno.md) | Qué requisitos se diseñaron y cuáles no |
 | [Historias de usuario](docs/user-stories) | HU-001 a HU-021, con criterios de aceptación |
 | [Diagrama de casos de uso](docs/UML) | Versión 2.0 (PlantUML) y versión 1.0 (PDF) |
 | [Diseño de interfaces](docs/design) | Enlace al prototipo en Figma, pantallas y guía de diseño |
