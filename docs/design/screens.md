@@ -2,10 +2,10 @@
 
 Inventario de las pantallas diseñadas en [Figma](https://www.figma.com/design/sVxsBw6xtnTPWCtjMJrPL7/Ven-al-Centro-y-Gana-%E2%80%93-Flujo-de-registro?node-id=0-1&t=DLfkUYIZnpshV6pP-0), su propósito y su correspondencia con los requisitos funcionales (RF) y las historias de usuario (HU).
 
-- **Versión del diseño:** 2.0 (segunda entrega).
+- **Versión del diseño:** 3.0 (tercera entrega). La versión 3 agrega 9 pantallas de flujos alternos, que están en Figma en la sección "Diseño v3 · Estados de flujos alternos".
 - **Formato de pantalla:** 360 × 800 px (móvil). Las pantallas 04 y 04b miden 360 × 1160 px porque tienen scroll.
 - **Etapas del flujo:** 1. Registro → 2. Datos de la compra → 3. Trivia → 4. Resultado.
-- **Total:** 17 pantallas (incluye estados de error, diálogos y paneles).
+- **Total:** 27 pantallas: 18 de la versión 2 (incluye estados de error, diálogos y paneles) y 9 de la versión 3.
 
 ---
 
@@ -31,8 +31,10 @@ flowchart TD
     E -->|Toma la foto| E4[05d · Foto tomada]
     E4 -->|Siguiente| F[06 · Instrucciones de la trivia]
     F -->|Entendido| G[07 · Pregunta 1]
-    G -->|Siguiente pregunta| H[09 · Pregunta 3]
-    H -->|Pregunta anterior| G
+    G -->|Siguiente pregunta| G2[08 · Pregunta 2]
+    G2 -->|Siguiente pregunta| H[09 · Pregunta 3]
+    G2 -->|Pregunta anterior| G
+    H -->|Pregunta anterior| G2
     H -->|3 de 3 correctas| J[10 · Respuestas correctas]
     H -->|Alguna incorrecta| K[10b · Respuestas incorrectas]
     J -->|Registrar otra compra| B
@@ -64,13 +66,28 @@ flowchart TD
 | 05d · Compra completa (foto tomada) | [05d-purchase-data-photo-taken.png](screens/05d-purchase-data-photo-taken.png) | RF-018 | HU-018 | — |
 | 06 · Instrucciones de la trivia | [06-trivia-instructions.png](screens/06-trivia-instructions.png) | RF-012 | HU-012 | RNF-006, RNF-012 |
 | 07 · Pregunta 1 | [07-trivia-question-1.png](screens/07-trivia-question-1.png) | RF-013, RF-019 | HU-013, HU-019 | RNF-006, RNF-008 |
+| 08 · Pregunta 2 | Figma, versión 3 | RF-013, RF-019 | HU-013, HU-019 | RNF-006 |
 | 09 · Pregunta 3 | [09-trivia-question-3.png](screens/09-trivia-question-3.png) | RF-013, RF-019 | HU-013, HU-019 | RNF-006 |
 | 10 · Respuestas correctas | [10-result-correct.png](screens/10-result-correct.png) | RF-014, RF-020 | HU-014, HU-020 | RNF-011 |
 | 10b · Respuestas incorrectas | [10b-result-incorrect.png](screens/10b-result-incorrect.png) | RF-015, RF-020 | HU-015, HU-020 | RNF-011 |
 
-**Cobertura:** las 17 pantallas cubren los 22 requisitos funcionales (RF-001 a RF-021). RNF-001 (diseño responsivo) y RNF-005 (contraste) aplican a todas las pantallas.
+**Cobertura:** con las pantallas de la versión 3, el diseño cubre los 22 requisitos funcionales (RF-001 a RF-021) con todos sus flujos alternos. El detalle está en la [comparación entre requisitos y diseño](../requirements/comparacion-requisitos-diseno.md). RNF-001 (diseño responsivo) y RNF-005 (contraste) aplican a todas las pantallas.
 
-**La pantalla de la pregunta 2 no se diseñó por separado**, porque es igual a la pregunta 1 con otro texto.
+**Pregunta 2:** la captura de la versión 2 (`08-trivia-question-2.jpeg`) mostraba "Terminar trivia" y repetía el texto de la pregunta 3. En la versión 3 se corrigió en Figma: la pregunta 2 tiene su propio texto y el botón "Siguiente pregunta".
+
+### Pantallas de la versión 3 (flujos alternos)
+
+| Pantalla | RF | HU | RNF |
+|---|---|---|---|
+| 01b · Inicio – Lista de comercios no disponible | RF-002 (A1) | HU-002 | RNF-010 |
+| 01c · Inicio – Bases bloqueadas por el navegador | RF-003 (A1) | HU-003 | RNF-010 |
+| 02c · Teléfono vacío | RF-004-A (A1), RF-021 | HU-004-A | RNF-010 |
+| 02d · Número muy largo | RF-004-A (A3), RF-021 | HU-004-A | RNF-009, RNF-010 |
+| 02e · Caracteres no numéricos | RF-004-A (A4), RF-021 | HU-004-A | RNF-009, RNF-010 |
+| 04c · Registro – No se pudo abrir el aviso de privacidad | RF-008 (A1) | HU-008 | RNF-010 |
+| 05e · Compra – Error al subir la foto | RF-011 (A2) | HU-011 | RNF-010 |
+| 07b · Pregunta 1 – Sin respuesta elegida | RF-013 (A3), RF-019 (A2) | HU-013, HU-019 | RNF-006 |
+| 08 · Pregunta 2 (corregida) | RF-013, RF-019 | HU-013, HU-019 | RNF-006 |
 
 ---
 

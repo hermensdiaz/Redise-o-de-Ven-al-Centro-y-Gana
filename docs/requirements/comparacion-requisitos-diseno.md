@@ -110,9 +110,9 @@ Están en Figma, en la sección **"Diseño v3 · Estados de flujos alternos"**. 
 |---|---|---|---|
 | 1 | Pantalla 08 · Pregunta 2 (v2) | Mostraba "Terminar trivia" en lugar de "Siguiente pregunta" (RF-013, RF-019) | Corregida en la versión 3 |
 | 2 | Pantalla 08 · Pregunta 2 (v2) | Repetía la pregunta 3 ("¿Qué usamos para cortar papel?") | Corregida en la versión 3 |
-| 3 | `docs/design/screens.md` | Dice que "la pantalla de la pregunta 2 no se diseñó por separado", y la pantalla no está en la matriz de correspondencia | Por actualizar con las pantallas v3 |
+| 3 | `docs/design/screens.md` | Dice que "la pantalla de la pregunta 2 no se diseñó por separado", y la pantalla no está en la matriz de correspondencia | Corregida: `screens.md` incluye la pregunta 2 y las pantallas v3 |
 | 4 | Pantalla 10b | Dice "intenta de nuevo regist**rado** otro ticket"; debe decir "regist**rando**" (RF-015, RNF-012) | Sin corregir |
-| 5 | Pantalla 02 | El campo muestra una marca ✓ de número válido que ningún requisito describe (RF-004-A) | Sin corregir |
+| 5 | Pantalla 02 | El campo muestra una marca ✓ de número válido que ningún requisito describía (RF-004-A) | Corregida: se documentó en RF-004-A (v2.1) y en HU-004-A (CA9) |
 
 ---
 
