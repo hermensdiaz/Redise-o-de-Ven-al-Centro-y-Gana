@@ -51,17 +51,22 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 
 ## Estado del proyecto
 
-**Segunda entrega:** definición de requisitos (versión 2.0) y diseño de interfaces.
+**Tercera entrega:** comparación entre requisitos y diseño, diseño v3, evolución del producto y evaluación de usabilidad.
 
 | Entregable | Estado |
 |---|---|
-| Requisitos funcionales (RF-001 a RF-021) | Versión 2.0 |
-| Requisitos no funcionales (RNF-001 a RNF-012) | Versión 2.0 |
+| Requisitos funcionales (RF-001 a RF-021, 22 en total) | Versión 2.0, redacción revisada |
+| Requisitos no funcionales (RNF-001 a RNF-012) | Versión 2.0, redacción revisada |
 | Historias de usuario (HU-001 a HU-021) | Versión 2.0 |
 | Diagrama de casos de uso | Versión 2.0 |
-| Prototipo de interfaces en Figma | Versión 2.0 |
-| Validación del diseño con el cliente | Aprobada por César |
-| Implementación | Hecha |
+| Prototipo de interfaces en Figma | Versión 3 (estados de flujos alternos) |
+| Validación del diseño v2 con el cliente | Aprobada por César |
+| Comparación entre requisitos y diseño | Terminada |
+| Evolución del producto (1ra a 3ra entrega) | Terminada |
+| Competencias de la tercera entrega | Terminadas |
+| Métricas de usabilidad (subir un ticket) | En proceso |
+| Presentación del antes y después | En proceso |
+| Video de la tercera entrega | En proceso |
 
 ## Documentación
 
@@ -76,11 +81,11 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | [Evolución del producto](docs/evolucion-del-producto.md) | Cómo cambiaron los requisitos y el diseño de la primera a la tercera entrega, y por qué |
 | [Historias de usuario](docs/user-stories) | HU-001 a HU-021, con criterios de aceptación |
 | [Diagrama de casos de uso](docs/UML) | Versión 2.0 (PlantUML) y versión 1.0 (PDF) |
-| [Diseño de interfaces](docs/design) | Enlace al prototipo en Figma, pantallas y guía de diseño |
+| [Diseño de interfaces](docs/design) | Prototipo en Figma (v2 y v3), pantallas y guía de diseño |
 | [Proceso](docs/process) | Evidencias, métrica de contribución individual, [contraste entre entregas](docs/process/contraste-primera-segunda-entrega.md) y [to do de la segunda entrega](docs/process/to-do-segunda-entrega.md) |
-| [Competencias](docs/competencies) | Competencias genéricas y específicas |
+| [Competencias](docs/competencies) | Competencias genéricas y específicas de cada entrega |
 | [Comentarios y feedback](docs/comentarios-y-feedback/feedback-cesar-rodriguez.md) | Observaciones del revisor y correcciones aplicadas |
-| [Registro de prompts](docs/prompts) | Prompts dados al agente de IA y el resultado de cada uno |
+| [Registro de prompts](docs/prompts) | Prompts dados al agente de IA, separados por entrega |
 | [Referencias](docs/bibliography/Referencias.md) | Bibliografía consultada |
 | [Video](docs/video) | Enlace al video de la entrega |
 
@@ -111,9 +116,11 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   ├── functional/               # RF-001 a RF-021
 │   │   ├── non-functional/           # RNF-001 a RNF-012
 │   │   ├── cambios-segunda-entrega.md   # Control de cambios de requisitos
-│   │   └── priorizacion-requisitos.md   # Priorización MoSCoW
+│   │   ├── priorizacion-requisitos.md   # Priorización MoSCoW
+│   │   └── comparacion-requisitos-diseno.md  # Qué se diseñó y qué no
 │   ├── user-stories/                 # HU-001 a HU-021
 │   ├── video/                        # Enlace al video
+│   ├── evolucion-del-producto.md     # De la 1ra a la 3ra entrega
 │   └── propuesta.md                  # Problemática, solución y alcance
 ├── process/
 │   ├── agreements/                   # Acuerdos del equipo (ACU-###)
@@ -133,6 +140,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 |---|---|
 | `main` | Versión estable entregada |
 | `segunda-entrega` | Trabajo de la segunda entrega |
+| `tercera-entrega` | Trabajo de la tercera entrega |
 
 Los cambios se integran a `main` mediante pull request. El workflow de GitHub Actions revisa que no queden marcadores de conflicto sin resolver.
 
@@ -172,6 +180,10 @@ Ejemplo: `docs(requirements): agregar priorización de requisitos con MoSCoW`
 | Eduardo Alberto Peniche Moreno | Integrante · Chief of Agents |
 
 **Cliente:** CANACO SERVYTUR Mérida.
+
+### Participación individual (tercera entrega)
+
+Tareas TAR-013 a TAR-030 del milestone [Tercera entrega](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/milestone/1). Los porcentajes de esta entrega y los acumulados de las tres entregas se agregarán al cerrar TAR-029, en la [métrica de contribución individual](docs/process/metricas.md).
 
 ### Participación individual (segunda entrega)
 
