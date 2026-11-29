@@ -2,8 +2,8 @@
 
 Este documento compara cada requisito funcional (RF) y no funcional (RNF) con las pantallas del prototipo, para saber qué se diseñó y qué no.
 
-- **Diseño revisado:** las 18 capturas de la versión 2.0 en [`docs/design/screens/`](../design/screens/), más las 9 pantallas de la versión 3 en [Figma](https://www.figma.com/design/sVxsBw6xtnTPWCtjMJrPL7/Ven-al-Centro-y-Gana-%E2%80%93-Flujo-de-registro?node-id=0-1), sección **"Diseño v3 · Estados de flujos alternos"**.
-- **Requisitos revisados:** RF-001 a RF-021 (22 RF, contando RF-004-A y RF-004-B) y RNF-001 a RNF-012, versión 2.0.
+- **Diseño revisado:** las 18 capturas de la versión 2.0 en [`docs/design/screens/`](../design/screens/), más las 9 pantallas de la versión 3 en [Figma](https://www.figma.com/design/sVxsBw6xtnTPWCtjMJrPL7/Ven-al-Centro-y-Gana-%E2%80%93-Flujo-de-registro?node-id=0-1), sección **"Diseño v3 · Estados de flujos alternos"**, y las pantallas de carga 02f y 05f, diseñadas en el canvas [Estados de carga](https://claude.ai/artifact/DQyiuDb2mWUArKAa29if2k) de Claude Design.
+- **Requisitos revisados:** RF-001 a RF-021 (22 RF, contando RF-004-A y RF-004-B) y RNF-001 a RNF-013 (RNF-013 se agregó en la tercera entrega).
 - **Fecha de la revisión:** 27/11/2026.
 
 ## Método
@@ -28,10 +28,10 @@ Este documento compara cada requisito funcional (RF) y no funcional (RNF) con la
 | | ✅ Diseñado | ❌ No diseñado | ⚠️ No cumple | ➖ No aplica | Total |
 |---|---|---|---|---|---|
 | **RF** | 22 | 0 | 0 | 0 | 22 |
-| **RNF** | 7 | 2 | 1 | 2 | 12 |
+| **RNF** | 9 | 1 | 1 | 2 | 13 |
 
 - **Los 22 RF están diseñados**, incluidos todos sus flujos alternos. En la versión 2.0 faltaban 9 flujos alternos en 7 RF; en la versión 3 se diseñaron con 9 pantallas nuevas (sección 2).
-- **Dos RNF no se diseñaron:** RNF-001 (solo hay pantallas de 360 px, ninguna de tableta) y RNF-004 (no hay estados de carga).
+- **Un RNF no se diseñó:** RNF-001 (solo hay pantallas de 360 px, ninguna de tableta). RNF-004 y el nuevo RNF-013 quedaron cubiertos con las pantallas de carga 02f y 05f.
 - **Un RNF no se cumple:** RNF-005, por el contraste del texto blanco sobre los botones naranjas y amarillos.
 
 ---
@@ -92,7 +92,7 @@ Están en Figma, en la sección **"Diseño v3 · Estados de flujos alternos"**. 
 | RNF-001 | Diseño responsivo (360 a 1024 px) | ❌ | Solo hay pantallas de 360 px (móvil). No hay ninguna en ancho de tableta ni de escritorio |
 | RNF-002 | Ejemplos dentro de los campos | ✅ | Pantalla 04, con los ejemplos que define el requisito |
 | RNF-003 | Navegación con menor énfasis | ✅ | "Regresar" es un enlace de texto arriba, separado del botón principal |
-| RNF-004 | Carga del catálogo en menos de 2 s | ❌ | No hay estados de carga, ni en el panel de sucursales ni al consultar el teléfono. El tiempo se mide en la implementación, pero el estado de espera sí se diseña |
+| RNF-004 | Carga del catálogo en menos de 2 s | ✅ | Estado de carga del panel de sucursales (05f). El tiempo de 2 s se mide en la implementación |
 | RNF-005 | Interfaz estandarizada y de alto contraste | ⚠️ | El blanco sobre naranja mide 2.87:1 y el blanco sobre amarillo ("Comenzar", "Entendido") mide 1.70:1; el requisito pide 4.5:1 ([guía de diseño](../design/design-guide.md), sección 2.3) |
 | RNF-006 | Trivia clara y con línea visual | ✅ | Tarjetas con borde, contador y opción elegida en naranja |
 | RNF-007 | Indicador de progreso por etapas | ✅ | "Paso X de 4" con 4 segmentos, nombres y ✓ en todas las pantallas del flujo |
@@ -100,6 +100,7 @@ Están en Figma, en la sección **"Diseño v3 · Estados de flujos alternos"**. 
 | RNF-009 | Teclado y formato según el dato | ➖ | El prefijo "+52", el contador y "$ … MXN" sí están diseñados. El tipo de teclado y el autocompletado no se pueden ver en un prototipo estático |
 | RNF-010 | Formato de los mensajes de error | ✅ | Borde rojo, ícono y mensaje específico en 02b–02e, 04b, 05c y 05e |
 | RNF-011 | Enmascaramiento de datos personales | ✅ | "999 ••• 9207" en 03b, 10 y 10b |
+| RNF-013 | Indicador de carga durante las esperas | ✅ | Botón "Verificando…" al consultar el número (02f) y "Cargando sucursales…" con filas de esqueleto en el panel (05f) |
 | RNF-012 | Redacción clara y consistente | ➖ | Se cumple el trato de "tú" y los botones con verbo. La ortografía se revisa en el texto final; hoy la pantalla 10b tiene una errata (sección 4) |
 
 ---
@@ -120,7 +121,7 @@ Están en Figma, en la sección **"Diseño v3 · Estados de flujos alternos"**. 
 
 **Requisitos funcionales sin diseñar:** ninguno.
 
-**Requisitos no funcionales sin diseñar (2):** RNF-001 (versiones de tableta y escritorio) y RNF-004 (estados de carga).
+**Requisitos no funcionales sin diseñar (1):** RNF-001 (versiones de tableta y escritorio).
 
 **Requisito diseñado que no cumple (1):** RNF-005 (contraste).
 

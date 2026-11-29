@@ -56,7 +56,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | Entregable | Estado |
 |---|---|
 | Requisitos funcionales (RF-001 a RF-021) | Versión 2.0 |
-| Requisitos no funcionales (RNF-001 a RNF-012) | Versión 2.0 |
+| Requisitos no funcionales (RNF-001 a RNF-013) | Versión 2.0 |
 | Historias de usuario (HU-001 a HU-021) | Versión 2.0 |
 | Diagrama de casos de uso | Versión 2.0 |
 | Prototipo de interfaces en Figma | Versión 2.0 |
@@ -69,7 +69,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 |---|---|
 | [Propuesta](docs/propuesta.md) | Problemática, propuesta de solución, usuarios y alcance |
 | [Requisitos funcionales](docs/requirements/functional) | RF-001 a RF-021 |
-| [Requisitos no funcionales](docs/requirements/non-functional) | RNF-001 a RNF-012 |
+| [Requisitos no funcionales](docs/requirements/non-functional) | RNF-001 a RNF-013 |
 | [Priorización de requisitos](docs/requirements/priorizacion-requisitos.md) | Priorización MoSCoW y orden de implementación |
 | [Control de cambios de requisitos](docs/requirements/cambios-segunda-entrega.md) | Requisitos nuevos y modificados en la segunda entrega |
 | [Comparación entre requisitos y diseño](docs/requirements/comparacion-requisitos-diseno.md) | Qué requisitos se diseñaron y cuáles no |
@@ -109,7 +109,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   └── third-delivery/           # Prompts de la tercera entrega
 │   ├── requirements/
 │   │   ├── functional/               # RF-001 a RF-021
-│   │   ├── non-functional/           # RNF-001 a RNF-012
+│   │   ├── non-functional/           # RNF-001 a RNF-013
 │   │   ├── cambios-segunda-entrega.md   # Control de cambios de requisitos
 │   │   └── priorizacion-requisitos.md   # Priorización MoSCoW
 │   ├── user-stories/                 # HU-001 a HU-021

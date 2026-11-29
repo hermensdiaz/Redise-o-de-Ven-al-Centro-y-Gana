@@ -2,7 +2,7 @@
 
 **Versión:** 1.0 · Segunda entrega
 **Fecha:** 31 de octubre de 2026
-**Alcance:** RF-001 a RF-021 y RNF-001 a RNF-012 (versión 2.0)
+**Alcance:** RF-001 a RF-021 y RNF-001 a RNF-013 (versión 2.0; RNF-013 agregado en la tercera entrega)
 
 ---
 
@@ -88,14 +88,15 @@ El orden dentro de cada nivel sigue el flujo del concursante y sus dependencias:
 | 2 | [RNF-011](non-functional/RNF-011.md) | Enmascaramiento de datos personales | 🔴 Debe | Protección de datos personales en lugares públicos (obligación de privacidad). |
 | 3 | [RNF-005](non-functional/RNF-005.md) | Interfaz estandarizada y de alto contraste | 🔴 Debe | Accesibilidad mínima (contraste de 4.5:1). **Hoy el diseño no lo cumple** en botones naranjas y amarillos (ver control de cambios). |
 | 4 | [RNF-004](non-functional/RNF-004.md) | Carga de sucursales en menos de 2 s | 🔴 Debe | Condición para que RF-009 y RF-017 sean usables. |
-| 5 | [RNF-008](non-functional/RNF-008.md) | Tamaños mínimos de controles y texto | 🟠 Debería | Atiende los toques accidentales y los problemas de lectura observados en campo. |
-| 6 | [RNF-010](non-functional/RNF-010.md) | Formato de los mensajes de error | 🟠 Debería | Complementa a RF-021; los errores no dependen solo del color. |
-| 7 | [RNF-003](non-functional/RNF-003.md) | Botones de navegación con menor énfasis | 🟠 Debería | Evita regresos involuntarios (meta: 0 toques accidentales). |
-| 8 | [RNF-002](non-functional/RNF-002.md) | Ejemplos dentro de los campos | 🟠 Debería | Criterio de calidad de RF-007. |
-| 9 | [RNF-006](non-functional/RNF-006.md) | Redacción y presentación de la trivia | 🟠 Debería | Reduce los fallos en la trivia por preguntas confusas. |
-| 10 | [RNF-009](non-functional/RNF-009.md) | Teclado y formato según el tipo de dato | 🟡 Podría | Reduce errores de captura; los formularios funcionan sin él. |
-| 11 | [RNF-007](non-functional/RNF-007.md) | Indicador de progreso por etapas | 🟡 Podría | Orientación adicional; ya existe un indicador básico "Paso X de 4". |
-| 12 | [RNF-012](non-functional/RNF-012.md) | Redacción clara y consistente | 🟡 Podría | Calidad de los textos; se puede corregir de forma continua. |
+| 5 | [RNF-013](non-functional/RNF-013.md) | Indicador de carga durante las esperas | 🟠 Debería | Complementa a RNF-004: evita toques repetidos y abandonos cuando el sistema tarda en responder. |
+| 6 | [RNF-008](non-functional/RNF-008.md) | Tamaños mínimos de controles y texto | 🟠 Debería | Atiende los toques accidentales y los problemas de lectura observados en campo. |
+| 7 | [RNF-010](non-functional/RNF-010.md) | Formato de los mensajes de error | 🟠 Debería | Complementa a RF-021; los errores no dependen solo del color. |
+| 8 | [RNF-003](non-functional/RNF-003.md) | Botones de navegación con menor énfasis | 🟠 Debería | Evita regresos involuntarios (meta: 0 toques accidentales). |
+| 9 | [RNF-002](non-functional/RNF-002.md) | Ejemplos dentro de los campos | 🟠 Debería | Criterio de calidad de RF-007. |
+| 10 | [RNF-006](non-functional/RNF-006.md) | Redacción y presentación de la trivia | 🟠 Debería | Reduce los fallos en la trivia por preguntas confusas. |
+| 11 | [RNF-009](non-functional/RNF-009.md) | Teclado y formato según el tipo de dato | 🟡 Podría | Reduce errores de captura; los formularios funcionan sin él. |
+| 12 | [RNF-007](non-functional/RNF-007.md) | Indicador de progreso por etapas | 🟡 Podría | Orientación adicional; ya existe un indicador básico "Paso X de 4". |
+| 13 | [RNF-012](non-functional/RNF-012.md) | Redacción clara y consistente | 🟡 Podría | Calidad de los textos; se puede corregir de forma continua. |
 
 ---
 
@@ -104,7 +105,7 @@ El orden dentro de cada nivel sigue el flujo del concursante y sus dependencias:
 | Iteración | Requisitos | Resultado |
 |---|---|---|
 | **1. Flujo mínimo completo** | RF-001, RF-004-A, RF-005, RF-006, RF-008, RF-021, RF-009, RF-017, RF-010, RF-011, RF-013, RF-014 + RNF-001, RNF-004, RNF-005, RNF-011 | Un concursante puede registrarse, subir su ticket, contestar la trivia y recibir su folio. |
-| **2. Usabilidad y apoyo** | RF-003, RF-015, RF-012, RF-007, RF-018, RF-004-B, RF-020, RF-002 + RNF-008, RNF-010, RNF-003, RNF-002, RNF-006 | Se atienden los problemas observados en campo y los casos de error. |
+| **2. Usabilidad y apoyo** | RF-003, RF-015, RF-012, RF-007, RF-018, RF-004-B, RF-020, RF-002 + RNF-013, RNF-008, RNF-010, RNF-003, RNF-002, RNF-006 | Se atienden los problemas observados en campo y los casos de error. |
 | **3. Refinamiento** | RF-016, RF-019 + RNF-009, RNF-007, RNF-012 | Comodidad y consistencia. |
 
 ---
@@ -114,6 +115,6 @@ El orden dentro de cada nivel sigue el flujo del concursante y sus dependencias:
 | Nivel | RF | RNF | Puntos (RF) |
 |---|---|---|---|
 | 🔴 Debe | 12 | 4 | 42 |
-| 🟠 Debería | 8 | 5 | 13 |
+| 🟠 Debería | 8 | 6 | 13 |
 | 🟡 Podría | 2 | 3 | 5 |
-| **Total** | **22** | **12** | **60** |
+| **Total** | **22** | **13** | **60** |
