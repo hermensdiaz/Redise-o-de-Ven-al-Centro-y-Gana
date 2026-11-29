@@ -4,7 +4,7 @@ Este documento explica cómo cambiaron los **requisitos** y el **diseño** del r
 
 | | Primera entrega | Segunda entrega | Tercera entrega |
 |---|---|---|---|
-| **Periodo** | 29/09/2026 al 05/10/2026 | 18/10/2026 al 31/10/2026 | 27/11/2026 al 09/12/2026 |
+| **Periodo** | 01/09/2026 al 31/09/2026 | 01/10/2026 al 31/10/2026 | 01/11/2026 al 31/11/2026 |
 | **Dónde está** | Commit [23193bd](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/23193bd) en `main` | Rama [`segunda-entrega`](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/tree/segunda-entrega) | Rama [`tercera-entrega`](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/tree/tercera-entrega) |
 | **Enfoque** | Entender el problema y escribir la primera versión de los requisitos | Corregir los requisitos con el feedback y diseñar las interfaces | Comparar requisitos y diseño, completar los flujos alternos y probar el diseño |
 | **Requisitos** | 15 RF y 6 RNF (v1.0) | 22 RF y 12 RNF (v2.0) | 22 RF y 12 RNF (v2.1 a v3.0, redacción corregida) |
