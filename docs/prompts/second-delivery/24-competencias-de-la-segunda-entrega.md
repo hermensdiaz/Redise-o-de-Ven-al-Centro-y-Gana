@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [8fc4f21](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/8fc4f21) |
-| **Archivos** | [docs/competencies/generic-competencies/second-delivery-generic-competencies.md](../competencies/generic-competencies/second-delivery-generic-competencies.md) · [docs/competencies/specific-competencies/second-delivery-specific-competencies.md](../competencies/specific-competencies/second-delivery-specific-competencies.md) |
+| **Archivos** | [docs/competencies/generic-competencies/second-delivery-generic-competencies.md](../../competencies/generic-competencies/second-delivery-generic-competencies.md) · [docs/competencies/specific-competencies/second-delivery-specific-competencies.md](../../competencies/specific-competencies/second-delivery-specific-competencies.md) |
 
 ## Prompt
 

@@ -6,7 +6,7 @@
 | **Categoría** | Control de versiones |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [c7fa2bd](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/c7fa2bd) |
-| **Archivos** | Los del prompt [16](16-requisitos-a-partir-del-diseno.md) (13 archivos en [docs/requirements](../requirements)) |
+| **Archivos** | Los del prompt [16](16-requisitos-a-partir-del-diseno.md) (13 archivos en [docs/requirements](../../requirements)) |
 
 ## Prompt
 

@@ -6,7 +6,7 @@
 | **Categoría** | Requisitos |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [2791d91](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/2791d91) |
-| **Archivos** | [docs/requirements/priorizacion-requisitos.md](../requirements/priorizacion-requisitos.md) · [README.md](../../README.md) |
+| **Archivos** | [docs/requirements/priorizacion-requisitos.md](../../requirements/priorizacion-requisitos.md) · [README.md](../../../README.md) |
 
 ## Prompt
 

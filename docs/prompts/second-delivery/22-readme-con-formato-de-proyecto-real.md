@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [30025d6](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/30025d6) |
-| **Archivos** | [README.md](../../README.md) |
+| **Archivos** | [README.md](../../../README.md) |
 
 ## Prompt
 

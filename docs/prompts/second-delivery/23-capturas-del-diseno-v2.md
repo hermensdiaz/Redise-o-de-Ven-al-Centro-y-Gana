@@ -6,7 +6,7 @@
 | **Categoría** | Diseño |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [aadc84c](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/aadc84c) |
-| **Archivos** | [docs/design/screens/](../design/screens) · [docs/design/screens.md](../design/screens.md) · [docs/design/README.md](../design/README.md) |
+| **Archivos** | [docs/design/screens/](../../design/screens) · [docs/design/screens.md](../../design/screens.md) · [docs/design/README.md](../../design/README.md) |
 
 ## Prompt
 

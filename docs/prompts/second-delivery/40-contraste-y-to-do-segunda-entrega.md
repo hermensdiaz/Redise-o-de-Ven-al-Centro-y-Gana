@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | Ver el historial de [docs/process](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commits/segunda-entrega/docs/process) |
-| **Archivos** | [docs/process/contraste-primera-segunda-entrega.md](../process/contraste-primera-segunda-entrega.md) · [docs/process/to-do-segunda-entrega.md](../process/to-do-segunda-entrega.md) |
+| **Archivos** | [docs/process/contraste-primera-segunda-entrega.md](../../process/contraste-primera-segunda-entrega.md) · [docs/process/to-do-segunda-entrega.md](../../process/to-do-segunda-entrega.md) |
 
 ## Prompt
 

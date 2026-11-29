@@ -6,7 +6,7 @@
 | **Categoría** | Diseño |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [a921d34](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/a921d34) |
-| **Archivos** | [docs/design/README.md](../design/README.md) · [docs/design/screens.md](../design/screens.md) · [docs/design/design-guide.md](../design/design-guide.md) · [docs/design/components.png](../design/components.png) · [docs/design/screens/](../design/screens) · [README.md](../../README.md) |
+| **Archivos** | [docs/design/README.md](../../design/README.md) · [docs/design/screens.md](../../design/screens.md) · [docs/design/design-guide.md](../../design/design-guide.md) · [docs/design/components.png](../../design/components.png) · [docs/design/screens/](../../design/screens) · [README.md](../../../README.md) |
 
 ## Prompt
 

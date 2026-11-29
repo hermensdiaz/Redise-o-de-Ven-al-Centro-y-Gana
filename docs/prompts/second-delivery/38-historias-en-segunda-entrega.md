@@ -6,7 +6,7 @@
 | **Categoría** | Requisitos |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [e8e5eeb](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/e8e5eeb) |
-| **Archivos** | [docs/user-stories/README.md](../user-stories/README.md), [HU-001](../user-stories/HU-001.md), [HU-002](../user-stories/HU-002.md), [HU-003](../user-stories/HU-003.md), [HU-004-A](../user-stories/HU-004-A.md), [HU-004-B](../user-stories/HU-004-B.md), [HU-005](../user-stories/HU-005.md), [HU-006](../user-stories/HU-006.md), [HU-007](../user-stories/HU-007.md), [HU-008](../user-stories/HU-008.md), [HU-009](../user-stories/HU-009.md), [HU-010](../user-stories/HU-010.md), [HU-011](../user-stories/HU-011.md), [HU-012](../user-stories/HU-012.md), [HU-013](../user-stories/HU-013.md), [HU-014](../user-stories/HU-014.md), [HU-015](../user-stories/HU-015.md) |
+| **Archivos** | [docs/user-stories/README.md](../../user-stories/README.md), [HU-001](../../user-stories/HU-001.md), [HU-002](../../user-stories/HU-002.md), [HU-003](../../user-stories/HU-003.md), [HU-004-A](../../user-stories/HU-004-A.md), [HU-004-B](../../user-stories/HU-004-B.md), [HU-005](../../user-stories/HU-005.md), [HU-006](../../user-stories/HU-006.md), [HU-007](../../user-stories/HU-007.md), [HU-008](../../user-stories/HU-008.md), [HU-009](../../user-stories/HU-009.md), [HU-010](../../user-stories/HU-010.md), [HU-011](../../user-stories/HU-011.md), [HU-012](../../user-stories/HU-012.md), [HU-013](../../user-stories/HU-013.md), [HU-014](../../user-stories/HU-014.md), [HU-015](../../user-stories/HU-015.md) |
 
 ## Prompt
 

@@ -104,6 +104,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   └── screens.md                # Flujo y matriz de pantallas
 │   ├── process/                      # Evidencias, métricas, contraste entre entregas y to do
 │   ├── prompts/                      # Registro de prompts dados al agente de IA
+│   │   ├── second-delivery/          # Prompts de la segunda entrega
+│   │   └── third-delivery/           # Prompts de la tercera entrega
 │   ├── requirements/
 │   │   ├── functional/               # RF-001 a RF-021
 │   │   ├── non-functional/           # RNF-001 a RNF-012

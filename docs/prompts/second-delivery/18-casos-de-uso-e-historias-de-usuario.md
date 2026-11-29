@@ -6,7 +6,7 @@
 | **Categoría** | Requisitos |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [b9232c6](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/b9232c6) |
-| **Archivos** | [docs/requirements/functional](../requirements/functional) · [docs/requirements/non-functional](../requirements/non-functional) · [docs/user-stories](../user-stories) · [docs/UML](../UML) · [docs/requirements/cambios-segunda-entrega.md](../requirements/cambios-segunda-entrega.md) · [README.md](../../README.md) |
+| **Archivos** | [docs/requirements/functional](../../requirements/functional) · [docs/requirements/non-functional](../../requirements/non-functional) · [docs/user-stories](../../user-stories) · [docs/UML](../../UML) · [docs/requirements/cambios-segunda-entrega.md](../../requirements/cambios-segunda-entrega.md) · [README.md](../../../README.md) |
 
 ## Prompt
 

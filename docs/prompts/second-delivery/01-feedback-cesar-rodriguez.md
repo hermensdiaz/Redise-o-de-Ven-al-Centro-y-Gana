@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [6150af6](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/6150af6) |
-| **Archivos** | [docs/comentarios-y-feedback/feedback-cesar-rodriguez.md](../comentarios-y-feedback/feedback-cesar-rodriguez.md) |
+| **Archivos** | [docs/comentarios-y-feedback/feedback-cesar-rodriguez.md](../../comentarios-y-feedback/feedback-cesar-rodriguez.md) |
 
 ## Prompt
 

@@ -26,7 +26,7 @@ Este documento compara el estado del proyecto al cierre de cada entrega: qué se
 | Feedback del revisor | No se documentó | [Comentarios y feedback](../comentarios-y-feedback/feedback-cesar-rodriguez.md) de César Rodríguez, con las correcciones enlazadas |
 | Competencias | Genéricas y específicas | Se agregaron las de la segunda entrega |
 | Métrica individual | Por contribuciones asignadas (todos al 100 %) | Por participación en el periodo, a partir del issue #38 |
-| Registro de prompts de IA | No había | [40 prompts](../prompts/README.md) documentados con su resultado |
+| Registro de prompts de IA | No había | [40 prompts](../prompts/second-delivery/README.md) documentados con su resultado |
 | Video | Guion, edición y subtítulos | Guion y diapositivas de la presentación |
 
 ---
@@ -84,7 +84,7 @@ En la primera entrega, los requisitos tenían problemas de forma y de contenido 
 |---|---|---|
 | Uso | No se documentó | Claude como agente para revisar, diseñar, redactar y subir cambios al repositorio |
 | Roles del equipo | Líder e integrantes | Se agregaron roles de IA: orquestador de agentes de IA (Hermen), AI Manager (Erick) y Chief of Agents (Eduardo) |
-| Trazabilidad | — | Cada prompt queda registrado en [docs/prompts](../prompts/README.md) con su commit |
+| Trazabilidad | — | Cada prompt queda registrado en [docs/prompts](../prompts/second-delivery/README.md) con su commit |
 
 ---
 

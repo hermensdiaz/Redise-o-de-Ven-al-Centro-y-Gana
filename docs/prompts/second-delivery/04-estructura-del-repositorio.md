@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [afafc62](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/afafc62) |
-| **Archivos** | [README.md](../../README.md) |
+| **Archivos** | [README.md](../../../README.md) |
 
 ## Prompt
 

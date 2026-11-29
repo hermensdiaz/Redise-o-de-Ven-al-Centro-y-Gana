@@ -6,7 +6,7 @@
 | **Categoría** | Gestión del equipo |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [b3e280b](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/b3e280b) |
-| **Archivos** | [README.md](../../README.md) · [docs/process/metricas.md](../process/metricas.md) |
+| **Archivos** | [README.md](../../../README.md) · [docs/process/metricas.md](../../process/metricas.md) |
 
 ## Prompt
 

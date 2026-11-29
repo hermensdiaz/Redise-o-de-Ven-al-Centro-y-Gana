@@ -6,7 +6,7 @@
 | **Categoría** | Gestión del equipo |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [7c7e888](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/7c7e888) |
-| **Archivos** | [README.md](../../README.md) · [docs/process/metricas.md](../process/metricas.md) |
+| **Archivos** | [README.md](../../../README.md) · [docs/process/metricas.md](../../process/metricas.md) |
 
 ## Prompt
 

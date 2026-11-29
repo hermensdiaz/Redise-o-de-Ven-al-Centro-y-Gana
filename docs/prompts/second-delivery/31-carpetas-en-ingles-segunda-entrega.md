@@ -6,7 +6,7 @@
 | **Categoría** | Organización del repositorio |
 | **Rama** | `rename-folders-english-segunda` (PR hacia `segunda-entrega`) |
 | **Commit** | [5e71180](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/5e71180) · PR [#60](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/pull/60) (fusionado en [309b032](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/309b032)) |
-| **Archivos** | [README.md](../../README.md), [templates/](../../templates), [process/](../../process), [docs/video/](../video), [docs/bibliography/](../bibliography), [docs/competencies/](../competencies), [docs/process/](../process) y [docs/requirements/](../requirements) |
+| **Archivos** | [README.md](../../../README.md), [templates/](../../../templates), [process/](../../../process), [docs/video/](../../video), [docs/bibliography/](../../bibliography), [docs/competencies/](../../competencies), [docs/process/](../../process) y [docs/requirements/](../../requirements) |
 
 ## Prompt
 

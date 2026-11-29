@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [30a3b06](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/30a3b06) |
-| **Archivos** | [docs/propuesta.md](../propuesta.md) · [docs/design/design-guide.md](../design/design-guide.md) · [README.md](../../README.md) |
+| **Archivos** | [docs/propuesta.md](../../propuesta.md) · [docs/design/design-guide.md](../../design/design-guide.md) · [README.md](../../../README.md) |
 
 ## Prompt
 

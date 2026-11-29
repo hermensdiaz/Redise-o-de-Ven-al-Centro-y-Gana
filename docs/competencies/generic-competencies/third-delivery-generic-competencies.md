@@ -17,7 +17,7 @@ Las siguientes competencias transversales se fortalecieron durante la tercera en
 - **Primer plan y su revisión:** a partir de ese análisis se generaron 46 tareas como issues (#63 a #108). Al revisarlas, el equipo concluyó que eran demasiado pequeñas y no tenían una dirección común, por lo que las cerró como *no planeadas*.
 - **Replanteamiento:** el trabajo se reorganizó alrededor de una sola ruta: **diseño del prototipo → verificación contra los requisitos → prueba con usuarios → ajustes**. Así cada actividad responde al objetivo de la entrega.
 
-**Evidencia:** issues [#63 a #108](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues?q=is%3Aissue+milestone%3A%22Tercera+entrega%22) del milestone *Tercera entrega* (cerrados como no planeados) · [Registro de prompts](../../prompts/README.md).
+**Evidencia:** issues [#63 a #108](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues?q=is%3Aissue+milestone%3A%22Tercera+entrega%22) del milestone *Tercera entrega* (cerrados como no planeados) · [Registro de prompts](../../prompts).
 
 ---
 
@@ -43,7 +43,7 @@ Las siguientes competencias transversales se fortalecieron durante la tercera en
 - **Límites identificados:** permisos de edición entre cuentas de Figma, el límite de llamadas del plan gratuito y la imposibilidad de descargar imágenes desde el entorno de la IA. Por eso algunas tareas, como exportar las capturas, quedaron en manos del equipo.
 - **Trazabilidad del uso de IA:** cada instrucción dada a la IA se registra junto con su resultado y su commit.
 
-**Evidencia:** [Registro de prompts](../../prompts/README.md) · [Comparación, sección Método](../../requirements/comparacion-requisitos-diseno.md#método) · commits de la rama `tercera-entrega` firmados como coautoría con la IA.
+**Evidencia:** [Registro de prompts](../../prompts) · [Comparación, sección Método](../../requirements/comparacion-requisitos-diseno.md#método) · commits de la rama `tercera-entrega` firmados como coautoría con la IA.
 
 ---
 

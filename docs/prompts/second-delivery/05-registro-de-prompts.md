@@ -6,7 +6,7 @@
 | **Categoría** | Documentación |
 | **Rama** | `segunda-entrega` |
 | **Commit** | Ver el historial de [docs/prompts](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commits/segunda-entrega/docs/prompts) |
-| **Archivos** | [docs/prompts/](README.md) · [README.md](../../README.md) |
+| **Archivos** | [docs/prompts/](README.md) · [README.md](../../../README.md) |
 
 ## Prompt
 

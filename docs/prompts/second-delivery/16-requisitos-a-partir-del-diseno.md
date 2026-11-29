@@ -6,7 +6,7 @@
 | **Categoría** | Requisitos |
 | **Rama** | `segunda-entrega` |
 | **Commit** | [c7fa2bd](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/c7fa2bd) (subido con el prompt [17](17-subir-los-requisitos.md)) |
-| **Archivos** | [docs/requirements/cambios-segunda-entrega.md](../requirements/cambios-segunda-entrega.md) · [RF-016 a RF-021](../requirements/functional) · [RNF-007 a RNF-012](../requirements/non-functional) |
+| **Archivos** | [docs/requirements/cambios-segunda-entrega.md](../../requirements/cambios-segunda-entrega.md) · [RF-016 a RF-021](../../requirements/functional) · [RNF-007 a RNF-012](../../requirements/non-functional) |
 
 ## Prompt
 
