@@ -65,7 +65,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | Evolución del producto (1ra a 3ra entrega) | Terminada |
 | Competencias de la tercera entrega | Terminadas |
 | Métricas de usabilidad (subir un ticket) | En proceso |
-| Presentación del antes y después | En proceso |
+| Presentación del antes y después |[ En proceso ](https://canva.link/vqw8n6txpe6bvb3)|
 | Video de la tercera entrega | En proceso |
 
 ## Documentación
