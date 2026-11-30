@@ -69,13 +69,13 @@
   const screens = {
     home: () => `${header('Ven al Centro y Gana', false)}
       <main class="main top">
-        <div class="logo" aria-label="Ven al Centro y Gana">VEN <small>AL</small> CENTRO<br><small>Y</small> GANA</div>
+        <img class="logo" src="logo-ven-al-centro.png" alt="Ven al Centro y Gana" width="200" height="141">
         <h2 class="title" style="text-align:center">Convierte tus compras en premios</h2>
         <p style="margin:0;font:600 16px var(--display)">Participa en 3 pasos:</p>
         <div class="steps">
-          <div><i>1</i>Registra tus datos y los de tu compra.</div>
-          <div><i>2</i>Toma una foto de tu ticket.</div>
-          <div><i>3</i>Responde bien 3 preguntas.</div>
+          <div><i><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="#F39A1E"/><path d="M8 8.5h8M8 12h8M8 15.5h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></i>Registra tus datos y los de tu compra.</div>
+          <div><i><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1.6 2.2H20a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.2a2 2 0 0 1 2-2h3.4L9 4Z" fill="#F39A1E"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="#fff" stroke-width="1.8"/></svg></i>Sube la foto de tu ticket de compra.</div>
+          <div><i><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7v12.5A1.5 1.5 0 0 0 6.5 21H17" fill="none" stroke="#F39A1E" stroke-width="2" stroke-linecap="round"/><rect x="8" y="2.5" width="13.5" height="15.5" rx="2" fill="#F39A1E"/><path d="M12.6 8a2.2 2.2 0 1 1 3.2 2c-.7.4-1 .8-1 1.5" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><circle cx="14.8" cy="14.4" r="1" fill="#fff"/></svg></i>Responde correctamente la trivia para confirmar tu participación.</div>
         </div>
         <div class="callout">Compra $200 o más en un comercio participante para entrar al sorteo.</div>
         <p class="tap">Toca aquí para empezar ↓</p>
