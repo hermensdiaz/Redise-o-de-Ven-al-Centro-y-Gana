@@ -128,6 +128,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   └── tasks/
 │       ├── active/                   # Tareas en curso (TAR-###)
 │       └── completed/                # Tareas terminadas
+├── prototype/                        # Prototipo funcional (HTML, CSS y JS) que se publica en Netlify
 ├── templates/                        # Plantillas de acuerdo, bitácora y tarea
 └── README.md
 ```
