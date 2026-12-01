@@ -181,9 +181,19 @@ Ejemplo: `docs(requirements): agregar priorización de requisitos con MoSCoW`
 
 **Cliente:** CANACO SERVYTUR Mérida.
 
-### Participación individual (tercera entrega)
+### Participación individual (tercera entrega y acumulado)
 
-Tareas TAR-013 a TAR-030 del milestone [Tercera entrega](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/milestone/1). Los porcentajes de esta entrega y los acumulados de las tres entregas se agregarán al cerrar TAR-029, en la [métrica de contribución individual](docs/process/metricas.md).
+Tareas TAR-013 a TAR-030 del milestone [Tercera entrega](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/milestone/1). El método y el detalle están en la [métrica de contribución individual](docs/process/metricas.md).
+
+| Integrante | 3ra entrega | Acumulado (3 entregas) |
+| :--- | :---: | :---: |
+| Hermen Steven Diaz Euan | 16.67 % | 16.67 % |
+| Erick Eduardo Bolaños Gonzáles | 16.67 % | 16.67 % |
+| Andrew Abimael Gonzalez Kantun | 16.67 % | 16.67 % |
+| Manuel Emiliano Canche Pacheco | 16.67 % | 16.67 % |
+| Eduardo Alberto Peniche Moreno | 16.67 % | 16.67 % |
+| Jacqueline Alessandra Ac Yam | 16.67 % | 16.67 % |
+| **Total** | **100 %** | **100 %** |
 
 ### Participación individual (segunda entrega)
 
