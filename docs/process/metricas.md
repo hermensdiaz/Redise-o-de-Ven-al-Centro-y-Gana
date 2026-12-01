@@ -43,19 +43,19 @@ Cada integrante se mide sobre un 100%, con respecto a las contribuciones que le 
 
 **Periodo medido:** del 27 de noviembre de 2026 a la fecha. Se toman en cuenta las tareas TAR-013 a TAR-030 del milestone [Tercera entrega](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/milestone/1). El issue #123 (TAR-026) se eliminó, por lo que no cuenta.
 
-**Método:** el mismo de la segunda entrega. El 100 % se reparte entre los integrantes que tuvieron tareas en el periodo. Se toman en cuenta los 6 integrantes activos del equipo. Todos cumplieron las tareas que se les asignaron, así que a cada uno le corresponde 100 % ÷ 6 ≈ 16.67 %.
+**Método:** el mismo de la segunda entrega. El 100 % se reparte entre los integrantes que tuvieron tareas en el periodo. Se toman en cuenta los 6 integrantes activos del equipo. Todos terminaron el 100 % de las tareas que se les asignaron, así que a cada uno le corresponde 100 % ÷ 6 ≈ 16.67 %.
 
 | Integrante | Tareas asignadas (issues) | Issues resueltos | % de participación |
 | :--- | :--- | :---: | :---: |
-| Hermen Steven Diaz Euan | Competencias de la tercera entrega ([#117](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/117))<br>Estados de carga ([#124](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/124))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 2 | 16.67 % |
-| Erick Eduardo Bolaños Gonzáles | Revisión de RF-010 a RF-013 y RNF-005 a RNF-007 ([#111](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/111))<br>Evolución del producto ([#116](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/116))<br>README de la tercera entrega ([#118](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/118))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Métrica acumulada ([#126](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/126)) | 4 | 16.67 % |
-| Andrew Abimael Gonzalez Kantun | Revisión de RF-001 a RF-004-B y RNF-001 a RNF-002 ([#109](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/109))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Tabla final de RF y RNF ([#125](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/125))<br>Crítica al curso ([#127](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/127)) | 2 | 16.67 % |
-| Manuel Emiliano Canche Pacheco | Revisión de RF-018 a RF-021 y RNF-011 a RNF-012 ([#113](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/113))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 2 | 16.67 % |
-| Eduardo Alberto Peniche Moreno | Revisión de RF-005 a RF-009 y RNF-003 a RNF-004 ([#110](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/110))<br>Presentación del antes y después ([#115](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/115))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Bitácoras, acuerdos y tareas ([#120](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/120)) | 4 | 16.67 % |
-| Jacqueline Alessandra Ac Yam | Revisión de RF-014 a RF-017 y RNF-008 a RNF-010 ([#112](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/112))<br>Contraste de botones y errata ([#122](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/122))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 3 | 16.67 % |
-| **Total** | | **17** | **100 %** |
+| Hermen Steven Diaz Euan | Competencias de la tercera entrega ([#117](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/117))<br>Estados de carga ([#124](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/124))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 3 | 16.67 % |
+| Erick Eduardo Bolaños Gonzáles | Revisión de RF-010 a RF-013 y RNF-005 a RNF-007 ([#111](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/111))<br>Evolución del producto ([#116](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/116))<br>README de la tercera entrega ([#118](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/118))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Métrica acumulada ([#126](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/126)) | 6 | 16.67 % |
+| Andrew Abimael Gonzalez Kantun | Revisión de RF-001 a RF-004-B y RNF-001 a RNF-002 ([#109](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/109))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Tabla final de RF y RNF ([#125](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/125))<br>Crítica al curso ([#127](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/127)) | 5 | 16.67 % |
+| Manuel Emiliano Canche Pacheco | Revisión de RF-018 a RF-021 y RNF-011 a RNF-012 ([#113](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/113))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 3 | 16.67 % |
+| Eduardo Alberto Peniche Moreno | Revisión de RF-005 a RF-009 y RNF-003 a RNF-004 ([#110](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/110))<br>Presentación del antes y después ([#115](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/115))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119))<br>Bitácoras, acuerdos y tareas ([#120](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/120)) | 5 | 16.67 % |
+| Jacqueline Alessandra Ac Yam | Revisión de RF-014 a RF-017 y RNF-008 a RNF-010 ([#112](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/112))<br>Contraste de botones y errata ([#122](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/122))<br>Métricas de usabilidad ([#121](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121))<br>Video ([#119](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/119)) | 4 | 16.67 % |
+| **Total** | | **26** | **100 %** |
 
-> "Issues resueltos" cuenta los issues cerrados al 1 de diciembre de 2026. El issue #121 es compartido por 5 integrantes y cuenta una vez para cada uno, por eso la suma por persona (17) es mayor que el número de issues cerrados.
+> El issue #121 (métricas de usabilidad) se asignó a 5 integrantes y el #119 (video) a los 6; cada uno cuenta una vez por persona, por eso la suma de la columna (26) es mayor que el número de issues.
 
 ## Acumulado de las tres entregas
 
@@ -65,12 +65,12 @@ Cada integrante se mide sobre un 100%, con respecto a las contribuciones que le 
 
 | Integrante | 1ra entrega | 2da entrega | 3ra entrega | **Acumulado** | Issues resueltos (total) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Hermen Steven Diaz Euan | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 8 |
-| Erick Eduardo Bolaños Gonzáles | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 12 |
-| Andrew Abimael Gonzalez Kantun | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 10 |
-| Manuel Emiliano Canche Pacheco | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 6 |
-| Eduardo Alberto Peniche Moreno | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 9 |
-| Jacqueline Alessandra Ac Yam | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 7 |
-| **Total** | **100 %** | **100 %** | **100 %** | **100 %** | **52** |
+| Hermen Steven Diaz Euan | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 9 |
+| Erick Eduardo Bolaños Gonzáles | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 14 |
+| Andrew Abimael Gonzalez Kantun | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 13 |
+| Manuel Emiliano Canche Pacheco | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 7 |
+| Eduardo Alberto Peniche Moreno | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 10 |
+| Jacqueline Alessandra Ac Yam | 16.67 % | 16.67 % | 16.67 % | **16.67 %** | 8 |
+| **Total** | **100 %** | **100 %** | **100 %** | **100 %** | **61** |
 
 > Los porcentajes están redondeados a dos decimales; el valor exacto es 100/6 % (16.666… %).
