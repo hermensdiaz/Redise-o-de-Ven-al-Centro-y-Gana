@@ -64,8 +64,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | Comparación entre requisitos y diseño | Terminada |
 | Evolución del producto (1ra a 3ra entrega) | Terminada |
 | Competencias de la tercera entrega | Terminadas |
-| Métricas de usabilidad (subir un ticket) | En proceso |
-| Presentación del antes y después |[ En proceso ](https://canva.link/vqw8n6txpe6bvb3)|
+| Métricas y prueba de usabilidad (subir un ticket) | [Terminadas](docs/metrics/resultados-usabilidad.md) |
+| Presentación del antes y después | [Terminada](https://canva.link/vqw8n6txpe6bvb3) |
 | Video de la tercera entrega | En proceso |
 
 ## Documentación
@@ -73,6 +73,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | Documento | Descripción |
 |---|---|
 | [Propuesta](docs/propuesta.md) | Problemática, propuesta de solución, usuarios y alcance |
+| [Usuarios](docs/users/usuarios.md) | Usuarios primarios, secundarios y potenciales, personas y escenarios |
+| [Propuesta de valor](docs/value-proposition/propuesta-de-valor.md) | Necesidad, comparación con el sistema actual y por qué el rediseño funciona mejor |
 | [Requisitos funcionales](docs/requirements/functional) | RF-001 a RF-021 |
 | [Requisitos no funcionales](docs/requirements/non-functional) | RNF-001 a RNF-013 |
 | [Priorización de requisitos](docs/requirements/priorizacion-requisitos.md) | Priorización MoSCoW y orden de implementación |
@@ -82,9 +84,11 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | [Historias de usuario](docs/user-stories) | HU-001 a HU-021, con criterios de aceptación |
 | [Diagrama de casos de uso](docs/UML) | Versión 2.0 (PlantUML) y versión 1.0 (PDF) |
 | [Diseño de interfaces](docs/design) | Prototipo en Figma (v2 y v3), pantallas y guía de diseño |
+| [Descripción del proceso](docs/process/descripcion-del-proceso.md) | Metodología, sprints, roles, flujo de trabajo y criterio de terminado |
+| [Resultados de la prueba de usabilidad](docs/metrics/resultados-usabilidad.md) | Resultados, hallazgos y conclusiones de la prueba con 35 participantes, más 2 de 60 años o más |
 | [Proceso](docs/process) | Evidencias, métrica de contribución individual, [contraste entre entregas](docs/process/contraste-primera-segunda-entrega.md) y [to do de la segunda entrega](docs/process/to-do-segunda-entrega.md) |
 | [Competencias](docs/competencies) | Competencias genéricas y específicas de cada entrega |
-| [Comentarios y feedback](docs/comentarios-y-feedback/feedback-cesar-rodriguez.md) | Observaciones del revisor y correcciones aplicadas |
+| [Comentarios y feedback](docs/comentarios-y-feedback/feedback-cesar-rodriguez.md) | Observaciones de la asesoría externa y correcciones aplicadas |
 | [Registro de prompts](docs/prompts) | Prompts dados al agente de IA, separados por entrega |
 | [Referencias](docs/bibliography/Referencias.md) | Bibliografía consultada |
 | [Video](docs/video) | Enlace al video de la entrega |
@@ -108,7 +112,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   ├── screens/                  # Capturas de las pantallas del prototipo
 │   │   ├── design-guide.md           # Guía de diseño (colores, tipografía, componentes)
 │   │   └── screens.md                # Flujo y matriz de pantallas
-│   ├── process/                      # Evidencias, métricas, contraste entre entregas y to do
+│   ├── metrics/                      # Métricas y resultados de la prueba de usabilidad
+│   ├── process/                      # Descripción del proceso, evidencias, métrica de contribución y contraste entre entregas
 │   ├── prompts/                      # Registro de prompts dados al agente de IA
 │   │   ├── second-delivery/          # Prompts de la segunda entrega
 │   │   └── third-delivery/           # Prompts de la tercera entrega
@@ -119,6 +124,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   ├── priorizacion-requisitos.md   # Priorización MoSCoW
 │   │   └── comparacion-requisitos-diseno.md  # Qué se diseñó y qué no
 │   ├── user-stories/                 # HU-001 a HU-021
+│   ├── users/                        # Usuarios, personas y escenarios
+│   ├── value-proposition/            # Propuesta de valor
 │   ├── video/                        # Enlace al video
 │   ├── evolucion-del-producto.md     # De la 1ra a la 3ra entrega
 │   └── propuesta.md                  # Problemática, solución y alcance
@@ -128,11 +135,25 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   └── tasks/
 │       ├── active/                   # Tareas en curso (TAR-###)
 │       └── completed/                # Tareas terminadas
+├── prototype/                        # Enlace al prototipo, encuesta, resultados y presentación final
 ├── templates/                        # Plantillas de acuerdo, bitácora y tarea
 └── README.md
 ```
 
 ## Flujo de trabajo
+
+El equipo trabaja con **Scrum híbrido**: un sprint de aproximadamente un mes por entrega, una reunión semanal en Discord dirigida por Hermen y las tareas registradas como issues `TAR-###`. El detalle está en la [descripción del proceso](docs/process/descripcion-del-proceso.md).
+
+```mermaid
+flowchart LR
+    A["Reunión semanal<br>en Discord"] --> B["Issue TAR-###<br>con responsable"]
+    B --> C["Rama feature/"]
+    C --> D["Pull request"]
+    D --> E["Revisión"]
+    E -->|Aprobado| F["Fusión en la rama<br>de la entrega"]
+    E -->|Cambios| C
+    F --> G["Issue cerrado"]
+```
 
 ### Ramas
 
@@ -141,8 +162,9 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | `main` | Versión estable entregada |
 | `segunda-entrega` | Trabajo de la segunda entrega |
 | `tercera-entrega` | Trabajo de la tercera entrega |
+| `feature/<issue>_<tema>_<nombre>` | Una tarea, creada desde la rama de la entrega |
 
-Los cambios se integran a `main` mediante pull request. El workflow de GitHub Actions revisa que no queden marcadores de conflicto sin resolver.
+Los cambios se integran a la rama de la entrega mediante pull request, con revisión antes de fusionarse. El workflow de GitHub Actions revisa que no queden marcadores de conflicto sin resolver.
 
 ### Convención de commits
 
@@ -164,7 +186,8 @@ Ejemplo: `docs(requirements): agregar priorización de requisitos con MoSCoW`
 
 ### Tareas y reuniones
 
-- Cada tarea se registra como issue con la [plantilla de tarea](.github/ISSUE_TEMPLATE/tarea.md), con responsable y fecha límite.
+- El equipo se reúne una vez por semana en Discord para revisar avances y acordar tareas.
+- Cada tarea se registra como issue con la [plantilla de tarea](.github/ISSUE_TEMPLATE/tarea.md), con responsable, fecha límite y criterios de aceptación, dentro del milestone de la entrega.
 - Los acuerdos y las bitácoras de reunión se documentan en `process/`, con las plantillas de `templates/`.
 
 ## Equipo

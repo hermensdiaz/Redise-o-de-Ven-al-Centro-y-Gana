@@ -7,7 +7,7 @@ Este documento explica cómo cambiaron los **requisitos** y el **diseño** del r
 | **Periodo** | 01/09/2026 al 31/09/2026 | 01/10/2026 al 31/10/2026 | 01/11/2026 al 31/11/2026 |
 | **Dónde está** | Commit [23193bd](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/commit/23193bd) en `main` | Rama [`segunda-entrega`](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/tree/segunda-entrega) | Rama [`tercera-entrega`](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/tree/tercera-entrega) |
 | **Enfoque** | Entender el problema y escribir la primera versión de los requisitos | Corregir los requisitos con el feedback y diseñar las interfaces | Comparar requisitos y diseño, completar los flujos alternos y probar el diseño |
-| **Requisitos** | 15 RF y 6 RNF (v1.0) | 22 RF y 12 RNF (v2.0) | 22 RF y 12 RNF (v2.1 a v3.0, redacción corregida) |
+| **Requisitos** | 15 RF y 6 RNF (v1.0) | 22 RF y 12 RNF (v2.0) | 22 RF y 13 RNF (v2.1 a v3.0, redacción corregida) |
 | **Diseño** | No había | Prototipo en Figma, versiones 1 y 2 (18 pantallas) | Versión 3: 9 pantallas nuevas (27 en total) |
 | **Origen de los cambios** | Prueba de campo en el sitio actual | Prueba de campo, feedback de César Rodríguez y validación con el cliente | Comparación entre requisitos y diseño, y prueba de usabilidad |
 
@@ -20,7 +20,7 @@ flowchart LR
     A["1ra entrega<br>Prueba de campo<br>15 RF · 6 RNF"] --> B["2da entrega<br>Feedback de César<br>Diseño v1 → v2<br>22 RF · 12 RNF · 22 HU"]
     B --> C["Validación<br>con el cliente"]
     C --> D["3ra entrega<br>Comparación requisitos–diseño<br>Diseño v3 · 27 pantallas"]
-    D --> E["Prueba de usabilidad<br>(pendiente)"]
+    D --> E["Prueba de usabilidad<br>35 participantes"]
 ```
 
 ---
@@ -122,7 +122,7 @@ Se revisó cada RF (flujo principal y flujos alternos) y cada RNF contra las pan
 |---|---|---|
 | RF con todos sus flujos diseñados | 15 de 22 (faltaban 9 flujos alternos en 7 RF) | **22 de 22** |
 | RNF diseñados | 7 de 12 | 7 de 12 (RNF-001 y RNF-004 sin diseñar; RNF-005 no cumple) |
-| Inconsistencias | 5 encontradas | 4 corregidas, 1 pendiente (errata de 10b) |
+| Inconsistencias | 5 encontradas | 5 corregidas |
 
 ### 3.2 Diseño: versión 2 → versión 3
 
@@ -147,18 +147,20 @@ Las pantallas v3 están en [Figma](https://www.figma.com/design/sVxsBw6xtnTPWCtj
 | HU-004-A: criterio de aceptación CA9 | El mismo caso |
 | RF-010 a RF-013 y RNF-005 a RNF-007 v3.0: redacción sin "debe", flujos completos y métricas medibles ([TAR-015](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/111)) | Revisión de redacción con los criterios del feedback de César |
 | RNF-005 v3.0: texto oscuro (#111827) sobre botones naranjas y amarillos | El blanco medía 2.87:1 y 1.70:1, y el requisito pide 4.5:1 |
-| Resto de los RF y RNF (TAR-013, TAR-014, TAR-016 y TAR-017) | En revisión |
+| Resto de los RF y RNF: redacción revisada ([TAR-013](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/109), [TAR-014](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/110), [TAR-016](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/112) y [TAR-017](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/113)) | Revisión de redacción con los criterios del feedback |
+| RNF-013 (nuevo): indicador de carga durante las esperas ([TAR-027](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/124)) | Ningún requisito cubría los estados de carga que pide RNF-004 |
 
-### 3.4 Pendientes de la tercera entrega
+### 3.4 Tareas de cierre de la tercera entrega
 
-| Pendiente | Requisito | Tarea |
+| Tarea | Requisito | Estado |
 |---|---|---|
-| Aplicar el contraste en Figma y corregir "registrado" → "registrando" en 10b | RNF-005, RNF-012 | [TAR-025](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/122) |
-| Pantallas en ancho de tableta | RNF-001 | [TAR-026](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/123) |
-| Estados de carga | RNF-004 | [TAR-027](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/124) |
-| Prueba de usabilidad: subir un ticket | Métricas de RNF-005, RF-012 y otros | [TAR-024](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121) |
+| Aplicar el contraste en Figma y corregir "registrado" → "registrando" en 10b ([TAR-025](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/122)) | RNF-005, RNF-012 | Terminada |
+| Estados de carga ([TAR-027](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/124)) | RNF-004, RNF-013 | Terminada |
+| Métricas y prueba de usabilidad: subir un ticket ([TAR-024](https://github.com/hermensdiaz/Redise-o-de-Ven-al-Centro-y-Gana/issues/121)) | RF-011, RF-012, RNF-005, RNF-010, RNF-013 | Terminada |
 
-> **Resultados de la prueba de usabilidad:** se agregarán aquí cuando se aplique la prueba, con los cambios que provoque en el diseño y en los requisitos.
+### 3.5 Resultados de la prueba de usabilidad
+
+35 personas probaron el prototipo entre el 30 de noviembre y el 1 de diciembre de 2026. 97 % terminó el registro, 66 % en menos de 3 minutos, y todos encontraron el botón para comenzar. Las oportunidades de mejora principales son conservar los datos al volver a participar (20 % perdió sus datos), hacer más claros los mensajes de error y revisar la selección de sucursal. Además, 2 participantes de 60 años o más tuvieron las mismas dificultades que se vieron en el sitio actual, así que falta confirmar los resultados con más personas mayores de 50. Detalle en [resultados de la prueba de usabilidad](metrics/resultados-usabilidad.md).
 
 ---
 
@@ -167,13 +169,13 @@ Las pantallas v3 están en [Figma](https://www.figma.com/design/sVxsBw6xtnTPWCtj
 | Indicador | 1ra | 2da | 3ra |
 |---|---|---|---|
 | Requisitos funcionales | 15 | 22 | 22 |
-| Requisitos no funcionales | 6 | 12 | 12 |
+| Requisitos no funcionales | 6 | 12 | 13 |
 | Historias de usuario | 0 | 22 | 22 |
 | Pantallas diseñadas | 0 | 18 | 27 |
 | RF con todos sus flujos diseñados | — | 15 | 22 |
 | Métricas cuantitativas en los RF | Pocas | Todas | Todas, revisadas |
-| Validación externa | Prueba de campo | Feedback de César y aprobación del cliente | Comparación y prueba de usabilidad |
+| Validación externa | Prueba de campo | Feedback de César y aprobación del cliente | Comparación y prueba de usabilidad (35 participantes) |
 
-**Conclusión:** en la primera entrega el producto era una especificación del sitio actual. En la segunda se convirtió en un diseño completo, con requisitos medibles y validado por el cliente. En la tercera se comprobó que diseño y requisitos dicen lo mismo: todos los RF quedaron diseñados con sus flujos alternos y los RNF pendientes están identificados con su tarea.
+**Conclusión:** en la primera entrega el producto era una especificación del sitio actual. En la segunda se convirtió en un diseño completo, con requisitos medibles y validado por el cliente. En la tercera se comprobó que diseño y requisitos dicen lo mismo: todos los RF quedaron diseñados con sus flujos alternos y la prueba de usabilidad confirmó que el registro se entiende, con oportunidades de mejora identificadas.
 
 Ver también el [contraste entre la primera y la segunda entrega](process/contraste-primera-segunda-entrega.md), que compara además la organización del repositorio y el proceso de trabajo.
