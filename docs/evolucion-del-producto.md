@@ -35,7 +35,7 @@ El equipo usó el sitio actual de *Ven al Centro y Gana* durante una **prueba de
 - Los **formularios** eran confusos: no se sabía qué formato llevaba cada dato.
 - El **registro del ticket** y la **trivia** no dejaban claro qué hacer ni en qué paso se estaba.
 
-Con eso se escribieron la [propuesta](propuesta.md) y la primera versión de los requisitos.
+Con eso se escribieron la propuesta (problema, solución y alcance, hoy en el [README](../README.md)) y la primera versión de los requisitos.
 
 ### Requisitos (versión 1.0)
 

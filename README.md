@@ -72,7 +72,6 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 
 | Documento | Descripción |
 |---|---|
-| [Propuesta](docs/propuesta.md) | Problemática, propuesta de solución, usuarios y alcance |
 | [Usuarios](docs/users/usuarios.md) | Usuarios primarios, secundarios y potenciales, personas y escenarios |
 | [Propuesta de valor](docs/value-proposition/propuesta-de-valor.md) | Necesidad, comparación con el sistema actual y por qué el rediseño funciona mejor |
 | [Requisitos funcionales](docs/requirements/functional) | RF-001 a RF-021 |
@@ -127,8 +126,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   ├── users/                        # Usuarios, personas y escenarios
 │   ├── value-proposition/            # Propuesta de valor
 │   ├── video/                        # Enlace al video
-│   ├── evolucion-del-producto.md     # De la 1ra a la 3ra entrega
-│   └── propuesta.md                  # Problemática, solución y alcance
+│   └── evolucion-del-producto.md     # De la 1ra a la 3ra entrega
 ├── process/
 │   ├── agreements/                   # Acuerdos del equipo (ACU-###)
 │   ├── logs/                         # Bitácoras de reuniones
