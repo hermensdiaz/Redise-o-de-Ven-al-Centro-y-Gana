@@ -79,6 +79,7 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 | [Priorización de requisitos](docs/requirements/priorizacion-requisitos.md) | Priorización MoSCoW y orden de implementación |
 | [Control de cambios de requisitos](docs/requirements/cambios-segunda-entrega.md) | Requisitos nuevos y modificados en la segunda entrega |
 | [Comparación entre requisitos y diseño](docs/requirements/comparacion-requisitos-diseno.md) | Qué requisitos se diseñaron y cuáles no |
+| [Listado final de requisitos](docs/requirements/listado-final-requisitos.md) | RF y RNF con su cobertura en el prototipo y en la prueba |
 | [Evolución del producto](docs/evolucion-del-producto.md) | Cómo cambiaron los requisitos y el diseño de la primera a la tercera entrega, y por qué |
 | [Historias de usuario](docs/user-stories) | HU-001 a HU-021, con criterios de aceptación |
 | [Diagrama de casos de uso](docs/UML) | Versión 2.0 (PlantUML) y versión 1.0 (PDF) |
@@ -121,7 +122,8 @@ El rediseño cubre el **Módulo de registro de participantes**, en 4 etapas:
 │   │   ├── non-functional/           # RNF-001 a RNF-013
 │   │   ├── cambios-segunda-entrega.md   # Control de cambios de requisitos
 │   │   ├── priorizacion-requisitos.md   # Priorización MoSCoW
-│   │   └── comparacion-requisitos-diseno.md  # Qué se diseñó y qué no
+│   │   ├── comparacion-requisitos-diseno.md  # Qué se diseñó y qué no
+│   │   └── listado-final-requisitos.md  # Cobertura final de RF y RNF
 │   ├── user-stories/                 # HU-001 a HU-021
 │   ├── users/                        # Usuarios, personas y escenarios
 │   ├── value-proposition/            # Propuesta de valor
