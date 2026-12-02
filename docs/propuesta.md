@@ -168,6 +168,8 @@ Registran sus datos personales, su ticket y realizan una Trivia.
 </tr>
 </table>
 
+También lo usan CANACO SERVYTUR y el personal que revisa los tickets, y se benefician los comercios del centro. El detalle de los usuarios primarios, secundarios y potenciales, con personas y escenarios, está en [Usuarios](users/usuarios.md). Lo que hace distinto al rediseño frente al sitio actual está en la [Propuesta de valor](value-proposition/propuesta-de-valor.md).
+
 ---
 
 <div align="center">
